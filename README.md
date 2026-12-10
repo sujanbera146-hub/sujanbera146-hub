@@ -8,7 +8,10 @@ Welcome to my GitHub Profile!
 - I am learning technology and programming.
 - I am interested in building projects.
 
-## My Goals
-- Learn new technologies.
-- Build useful projects.
-- Improve my skills.
+## 🛠️ My Skills
+- C Programming
+
+## 🎯 My Goal
+- Improve my C Programming skills.
+- Practice coding.
+- Build projects using C.
