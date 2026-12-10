@@ -83,3 +83,66 @@ const sujan = {
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,100:7dd3fc&height=120&section=footer" width="100%" alt="footer" />
 
 </div>
+Hi, I'm Sujan Bera 👋
+
+🎓 First Year CSE Student | Aspiring Software Developer
+
+Welcome to my GitHub Profile!
+
+I'm a Computer Science and Engineering student at Guru Nanak Institute of Technology (GNIT), passionate about programming, technology, and software development.
+
+I am currently learning programming fundamentals, exploring new technologies, and building my skills to become a professional software developer.
+
+---
+
+🚀 About Me
+
+- 🎓 Studying Computer Science & Engineering at GNIT
+- 💻 Aspiring Software Developer
+- 🌱 Currently learning C++ and Python
+- 🤖 Exploring AI Tools and Modern Technologies
+- 🎯 Goal: Build useful software and become a skilled engineer
+- 📚 Always learning and improving my coding skills
+
+---
+
+🛠️ Tech Stack
+
+Languages
+
+"C" (https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+"C++" (https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+Tools
+
+"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+"ChatGPT" (https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white)
+
+---
+
+📊 GitHub Stats
+
+"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=Sujanbera146-hub&show_icons=true&theme=tokyonight)
+
+"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=Sujanbera146-hub&layout=compact&theme=tokyonight)
+
+---
+
+📈 Contribution Activity
+
+"Contribution Graph" (https://github-readme-activity-graph.vercel.app/graph?username=Sujanbera146-hub&theme=tokyo-night)
+
+---
+
+🤝 Connect With Me
+
+- 💼 LinkedIn: Add your LinkedIn profile URL here
+- 🐙 GitHub: "@Sujanbera146-hub" (https://github.com/Sujanbera146-hub)
+
+---
+
+⭐ Thanks for visiting my profile!
+
+Learning today, building tomorrow.
